@@ -1,3 +1,8 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: blue;
+}
+
 h1 {
     text-align: center;
     font-size: 50px;
@@ -6,12 +11,12 @@ h1 {
     display: flex;
     gap: 50px;
     justify-content: space-around;
+    margin-bottom: 150px;
 }
 
 .anime {
-    background-color: gainsboro;
-    height: 500px;
-    width: 350px;
+    height: 450px;
+    width: 300px;
     border-radius: 10px;
 }
 .anime img {
@@ -22,7 +27,7 @@ h1 {
 #navButtons {
     display: flex;
     justify-content: space-around;
-    margin-top: 100px;
+    margin-top: 200px;
 }
 
 button {
@@ -35,4 +40,11 @@ button {
     opacity: 0.3;
     cursor: not-allowed;
     pointer-events: none;
+}
+
+.detailButtons {
+    height: 30px;
+    width: 300px;
+    font-size: medium;
+    
 }

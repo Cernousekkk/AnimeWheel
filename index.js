@@ -36,7 +36,7 @@ function renderCards() {
         currentArticle.innerHTML = `
         <img src="${anime.url}" alt="${anime.title}"> 
         <h2>${anime.title}</h2>
-        <button class="detailBtn">Show Detail</button>`;
+        <button class="detailButtons">Show Detail</button>`;
     });
 
     prevBtn.classList.toggle("inactive", currentPage === 0);
@@ -59,5 +59,15 @@ prevBtn.addEventListener("click", () => {
         renderCards();
     }
 });
+
+const body = document.querySelector("body");
+body.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowRight") {
+        nextBtn.click();
+    }
+    if (event.key === "ArrowLeft") {
+        prevBtn.click();
+    }
+})
 
 renderCards();
