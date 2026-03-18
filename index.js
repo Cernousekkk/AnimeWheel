@@ -22,7 +22,7 @@ const data = [
     { id: 21, title: "Ishuzoku Reviewers", url: "https://m.media-amazon.com/images/I/91XvI8EAG3L._AC_UF1000,1000_QL80_.jpg", description: "Adventurers in a fantasy world travel to different regions to visit and review brothels run by various mythical species." }
 ];
 
-const currentPage = 0;
+let currentPage = 0;
 
 function renderCards() {
     const articles = document.querySelectorAll(".anime");
@@ -33,6 +33,31 @@ function renderCards() {
     animeToShow.forEach((anime, index) => {
         const currentArticle = articles[index];
 
-        currentArticle.innerHTML = '<img src="${anime.url}" alt="${anime.title}"> <h2>${anime.title}</h2>';
+        currentArticle.innerHTML = `
+        <img src="${anime.url}" alt="${anime.title}"> 
+        <h2>${anime.title}</h2>
+        <button class="detailBtn">Show Detail</button>`;
     });
-}
+
+    prevBtn.classList.toggle("inactive", currentPage === 0);
+    nextBtn.classList.toggle("inactive", (currentPage + 1) * 3 >= data.length);
+};
+
+const nextBtn = document.querySelector(".buttonNext");
+const prevBtn = document.querySelector(".buttonPrevious");
+
+nextBtn.addEventListener("click", () => {
+    if((currentPage + 1) * 3 < data.length) {
+        currentPage++;
+        renderCards();
+    }
+});
+
+prevBtn.addEventListener("click", () => {
+    if(currentPage > 0) {
+        currentPage--;
+        renderCards();
+    }
+});
+
+renderCards();
