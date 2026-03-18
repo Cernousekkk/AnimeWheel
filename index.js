@@ -1,0 +1,23 @@
+const data = [
+    { id: 1, title: "Made in Abyss", url: "https://m.media-amazon.com/images/I/71-mI0MBszL._AC_UF1000,1000_QL80_.jpg" },
+    { id: 2, title: "Dr. Stone", url: "https://static.posters.cz/image/1300/144682.jpg" },
+    { id: 3, title: "Kaguya-sama: Love is War", url: "https://libris.to/media/jacket/38316154o.jpg" },
+    { id: 4, title: "86: Eighty-Six", url: "https://cdn.kobo.com/book-images/d5e87479-510d-487a-b73e-00dc128b762c/1200/1200/False/kaguya-sama-love-is-war-vol-26.jpg" },
+    { id: 5, title: "Vivy: Fluorite Eye's Song", url: "https://m.media-amazon.com/images/M/MV5BNjA1MzlhOWEtYmQ1OC00MTUwLTliZDQtNGRlYmE4ZTVmMWQxXkEyXkFqcGc@._V1_.jpg" },
+    { id: 6, title: "Paripi Koumei (Ya Boy Kongming!)", url: "https://m.media-amazon.com/images/M/MV5BMjc3YjcyYTctZTg5NC00NjE0LThmZTctNDU1ZjI1YWMyZjllXkEyXkFqcGc@._V1_.jpg" },
+    { id: 7, title: "Sousou no Frieren", url: "https://www.serialzone.cz/obrazky/plakaty/sousou-no-frieren-34642.jpg" },
+    { id: 8, title: "Oshi no Ko", url: "https://m.media-amazon.com/images/M/MV5BYzM3ZGJkN2YtOTQ5Ny00MzEyLTlkMzQtZDVhYzM3YWFlM2QwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { id: 9, title: "Dandadan", url: "https://www.obchod.crew.cz/im/coc/1280/0/content/968872/cover_image.1728049855.jpg" },
+    { id: 10, title: "Initial D", url: "https://1263469901.rsc.cdn77.org/images/2023/08/29/external_file_1565723596528650888.jpg" },
+    { id: 11, title: "Shinsekai yori", url: "https://static.zerochan.net/Shinsekai.Yori.full.1336735.jpg" },
+    { id: 12, title: "Re:Creators", url: "https://www.serialzone.cz/obrazky/plakaty/re-creators-5173.jpg" },
+    { id: 13, title: "Seishun Buta Yarou wa Bunny Girl Senpai", url: "https://m.media-amazon.com/images/M/MV5BZWRjNWY5YmItZTFkNS00ZjdiLWJiMWMtODFjYzk1NjU2MWU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { id: 14, title: "Sono Bisque Doll wa Koi wo Suru", url: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1717223470i/214105186.jpg" },
+    { id: 15, title: "Lycoris Recoil", url: "https://m.media-amazon.com/images/I/81Hmb+fOwDL._AC_UF1000,1000_QL80_.jpg" },
+    { id: 16, title: "Psycho-Pass", url: "https://m.media-amazon.com/images/M/MV5BNjQ1OTNkZGYtODVlMC00NWI0LWJiYjItMzM4M2U4NjY0ZTYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { id: 17, title: "Overlord", url: "https://m.media-amazon.com/images/I/91bnzh4zwkL._AC_UF894,1000_QL80_.jpg" },
+    { id: 18, title: "Sword Art Online", url: "https://www.obchod.crew.cz/im/coc/1280/0/content/983041/cover_image.1737986960.jpg" },
+    { id: 19, title: "Wangan Midnight", url: "https://m.media-amazon.com/images/M/MV5BMDBkY2M1MmEtYzAyNi00NzY2LTgwNTYtYTUxNTlkOTRlODBjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { id: 20, title: "Mirai Nikki", url: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1439051413i/21858655.jpg" },
+    { id: 21, title: "Ishuzoku Reviewers", url: "https://m.media-amazon.com/images/I/91XvI8EAG3L._AC_UF1000,1000_QL80_.jpg" }
+];
