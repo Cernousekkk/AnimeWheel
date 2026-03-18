@@ -75,7 +75,4 @@ body.addEventListener("keydown", (event) => {
     }
 })
 
-
-
-
 renderCards();
