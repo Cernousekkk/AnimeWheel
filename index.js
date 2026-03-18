@@ -21,3 +21,18 @@ const data = [
     { id: 20, title: "Mirai Nikki", url: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1439051413i/21858655.jpg", description: "A lonely student is forced into a survival game where twelve people use diaries that predict the future to eliminate one another." },
     { id: 21, title: "Ishuzoku Reviewers", url: "https://m.media-amazon.com/images/I/91XvI8EAG3L._AC_UF1000,1000_QL80_.jpg", description: "Adventurers in a fantasy world travel to different regions to visit and review brothels run by various mythical species." }
 ];
+
+const currentPage = 0;
+
+function renderCards() {
+    const articles = document.querySelectorAll(".anime");
+
+    const start = currentPage * 3;
+    const animeToShow = data.slice(start, start + 3)
+
+    animeToShow.forEach((anime, index) => {
+        const currentArticle = articles[index];
+
+        currentArticle.innerHTML = '<img src="${anime.url}" alt="${anime.title}"> <h2>${anime.title}</h2>';
+    });
+}
