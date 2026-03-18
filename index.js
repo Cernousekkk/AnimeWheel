@@ -37,6 +37,11 @@ function renderCards() {
         <img src="${anime.url}" alt="${anime.title}"> 
         <h2>${anime.title}</h2>
         <button class="detailButtons">Show Detail</button>`;
+
+        const details = currentArticle.querySelector(".detailButtons")
+        details.onclick = () => {
+        alert(anime.description)
+        };
     });
 
     prevBtn.classList.toggle("inactive", currentPage === 0);
@@ -69,5 +74,8 @@ body.addEventListener("keydown", (event) => {
         prevBtn.click();
     }
 })
+
+
+
 
 renderCards();
